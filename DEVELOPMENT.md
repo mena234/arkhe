@@ -6,9 +6,9 @@ These notes retain implementation details and earlier verification records. Depl
 
 A compact, cloud-backed MVP for Soho Residence: a material board, editable schedule, project dashboard, attachments, CSV/PDF exports, and revocable read-only client previews.
 
-## Hosted on ChatGPT Sites
+## Server edition in this repository
 
-The active deployment uses **Sites + Cloudflare Workers, D1, R2, and dispatch-owned ChatGPT sign-in**. This is the supported, tested deployment target. Supabase is an optional separate port, not the active hosted backend.
+The server implementation uses Cloudflare Workers, D1, R2 and ChatGPT sign-in. The linked live demo is a separate browser edition with local file storage and same-browser previews.
 
 - Public site entry and client previews; sign-in required for all private project APIs and the main workspace.
 - Each signed-in user receives a separate Soho Residence sample project, five spaces, and twelve items. Initialization is an atomic, idempotent batch.

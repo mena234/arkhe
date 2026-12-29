@@ -7,17 +7,19 @@ A material specification workspace for interior design projects. Arkhe brings ma
 ## What you can explore
 
 - A material board and editable specification schedule organized by space.
-- Private image and PDF attachments with CSV and PDF exports.
+- Browser-local image and PDF attachments with CSV and PDF exports.
 - A project dashboard with totals and activity.
 - Read-only client previews that can be revoked, plus a guided workspace tour.
 
 ## Try the demo
 
-1. Open the demo and sign in through the offered ChatGPT sign-in flow.
+1. Open the demo to go directly to the sample board.
 2. Explore the Soho Residence sample project or select **Take a tour**.
 3. Inspect a material, review the schedule, and try an export or client preview.
 
-## Technology
+The live demo saves edits and uploaded files to IndexedDB in this browser. Preview links work in the same browser profile. Use PDF or CSV exports to send a copy elsewhere. Clearing site data removes local changes.
+
+## Repository implementation
 
 React, TypeScript, Next.js App Router conventions through Vinext, Tailwind CSS, jsPDF, Cloudflare Workers, D1, and R2. A separate Supabase adapter is also included.
 
@@ -45,7 +47,7 @@ npm run build
 
 ## Scope and limitations
 
-Arkhe is a single-owner project MVP. Team collaboration, supplier integrations, and billing are not implemented. The active hosted backend uses D1/R2; the optional Supabase/Vercel path needs additional parity work before deployment. Hosted workspace access requires sign-in; shared client previews are read-only.
+Arkhe is a single-owner project MVP. Team collaboration, supplier integrations, and billing are not implemented. The full server implementation in this repository uses signed-in workspaces, D1 and R2. It supports revocable, read-only preview links across devices. The Supabase port is experimental.
 
 ## More detail
 
