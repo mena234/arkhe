@@ -2,7 +2,7 @@
 
 A material specification workspace for interior design projects. Arkhe brings material selections, room schedules, attachments, budgets, and client previews into one place.
 
-**[Open the live demo](https://arkhe-materials.ramzy.tech/)** · [Developer guide](DEVELOPMENT.md)
+**[Open the live demo](https://arkhe-soho-residence.mina299222.chatgpt.site/)** · [Developer guide](DEVELOPMENT.md)
 
 ## What you can explore
 

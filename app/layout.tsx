@@ -7,7 +7,7 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], display: "swap" });
 
 export async function generateMetadata(): Promise<Metadata> {
-  const origin = "https://arkhe-materials.ramzy.tech";
+  const origin = "https://arkhe-soho-residence.mina299222.chatgpt.site";
   const description = "A professional spatial-design workspace for materials, quantities, pricing, approvals, and client-ready specification schedules.";
   return {
     metadataBase: new URL(origin),
